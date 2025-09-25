@@ -9,6 +9,7 @@ Expose a `List<Enemy>` when Enemy is abstract. Maybe you'd want a `Goblin<T> whe
 
 ```cs
 using UnityEngine;
+using Kiryonn.UnityAttributes;
 
 public abstract class AbstractType { }
 
